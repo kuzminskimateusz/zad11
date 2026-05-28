@@ -1,0 +1,6 @@
+@zad11_HostAddress = http://localhost:5176
+
+GET {{zad11_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
